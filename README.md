@@ -34,7 +34,7 @@ Tout le contenu personnel est dans **`src/data/`**. Les textes sont au format `{
 - **CV** : place `cv.pdf` dans `public/` puis `cv: '/cv.pdf'` (le bouton apparaît automatiquement).
 - **Captures de projets** : place-les dans `public/projects/` et renseigne `image: '/projects/mon-projet.jpg'` (format conseillé 16:10, WebP/JPG < 200 Ko). Sans image, un visuel « code » est généré.
 - **Filtres de projets** : générés automatiquement à partir des `stack`.
-- **SEO** : mets à jour `<title>`, la description, les balises Open Graph et l'URL canonique dans `index.html`. Remplace `public/og-image.svg` par un **PNG 1200×630** pour une compatibilité maximale (LinkedIn, X…).
+- **SEO** : mets à jour `<title>`, la description, les balises Open Graph et l'URL canonique dans `index.html`. Image de partage : `public/og-image.png` (1200×630).
 - **Couleurs / polices** : variables du bloc `@theme` dans `src/index.css`.
 
 ## ✉️ Formulaire de contact
