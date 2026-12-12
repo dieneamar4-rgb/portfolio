@@ -29,16 +29,13 @@ export const profile = {
   /** Photo de profil : place ton image dans /public (ex. /avatar.jpg). Laisse vide pour afficher tes initiales. */
   avatar: '/avatar.jpg',
   email: 'dieneamar4@gmail.com',
-  github: 'https://github.com/ton-pseudo',
-  linkedin: 'https://www.linkedin.com/in/ton-profil',
+  github: 'https://github.com/dieneamar4-rgb',
+  /** Laisse vide pour masquer l'icône. */
+  linkedin: '',
   /** Lien vers ton CV dans /public (ex. /cv.pdf). Laisse vide pour masquer le bouton. */
   cv: '',
-  /** Chiffres clés de la section À propos. */
-  stats: [
-    { value: 3, suffix: '', label: { fr: "Années d'études", en: 'Years of study' } },
-    { value: 12, suffix: '+', label: { fr: 'Projets réalisés', en: 'Projects built' } },
-    { value: 20, suffix: '+', label: { fr: 'Technologies', en: 'Technologies' } },
-  ] satisfies { value: number; suffix: string; label: Localized }[],
+  /** Chiffres clés de la section À propos, ex. { value: 3, suffix: '+', label: { fr: 'Projets', en: 'Projects' } }. Vide = bloc masqué. */
+  stats: [] as { value: number; suffix: string; label: Localized }[],
 }
 
 export const fullName = `${profile.firstName} ${profile.lastName}`

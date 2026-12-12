@@ -21,7 +21,7 @@ export const socialLinks = [
   { label: 'GitHub', href: profile.github, Icon: GithubIcon },
   { label: 'LinkedIn', href: profile.linkedin, Icon: LinkedinIcon },
   { label: 'Email', href: `mailto:${profile.email}`, Icon: Mail },
-]
+].filter(({ href }) => href)
 
 /** Liens réseaux sociaux avec animation au survol (lévitation + lueur). */
 export function SocialIcons({ size = 'md' }: { size?: 'sm' | 'md' }) {

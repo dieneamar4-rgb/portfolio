@@ -1,7 +1,8 @@
 import type { Localized } from './types'
 
 export type TimelineItem = {
-  period: string
+  /** Vide = aucune date affichée. */
+  period?: string
   type: 'education' | 'work'
   title: Localized
   place: string
@@ -11,46 +12,36 @@ export type TimelineItem = {
 /** ✏️ Ton parcours, du plus récent au plus ancien. */
 export const timeline: TimelineItem[] = [
   {
-    period: '2025 — Aujourd’hui',
-    type: 'work',
-    title: { fr: 'Développeur Full Stack Freelance', en: 'Freelance Full Stack Developer' },
-    place: 'Indépendant',
-    description: {
-      fr: 'Conception et déploiement d’applications web sur mesure pour des PME : sites vitrines, outils internes, API.',
-      en: 'Design and deployment of custom web applications for SMBs: websites, internal tools, APIs.',
-    },
-  },
-  {
-    period: '2025',
+    period: '2026',
     type: 'education',
     title: {
       fr: "Diplôme en Développement et Administration d'Applications",
       en: 'Degree in Application Development & Administration',
     },
-    place: '[Nom de l’école]',
+    place: 'Université Alioune Diop de Bambey',
     description: {
       fr: 'Développement web et logiciel, bases de données, administration systèmes et réseaux, gestion de projet.',
       en: 'Web & software development, databases, systems & network administration, project management.',
     },
   },
   {
-    period: '2024',
+    // ✏️ Ajoute `period` et tes vraies missions
     type: 'work',
-    title: { fr: 'Stage — Développeur Web', en: 'Internship — Web Developer' },
-    place: '[Entreprise]',
+    title: { fr: 'Stage en entreprise', en: 'Internship' },
+    place: 'MD Tech Solutions',
     description: {
-      fr: 'Développement de fonctionnalités sur une application Laravel/Vue, écriture de tests et mise en place d’un pipeline CI.',
-      en: 'Built features on a Laravel/Vue application, wrote tests and set up a CI pipeline.',
+      fr: 'Stage effectué au sein de MD Tech Solutions.',
+      en: 'Internship at MD Tech Solutions.',
     },
   },
   {
     period: '2022',
     type: 'education',
-    title: { fr: 'Baccalauréat', en: 'High School Diploma' },
-    place: '[Lycée]',
+    title: { fr: 'Baccalauréat — Sciences expérimentales', en: 'High School Diploma — Experimental Sciences' },
+    place: 'Lycée Demba Diop',
     description: {
-      fr: 'Premiers pas en programmation et découverte du développement web.',
-      en: 'First steps in programming and discovery of web development.',
+      fr: 'Formation scientifique : mathématiques, sciences physiques et sciences de la vie et de la Terre.',
+      en: 'Science track: mathematics, physics, chemistry, life and earth sciences.',
     },
   },
 ]

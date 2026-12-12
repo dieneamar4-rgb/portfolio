@@ -79,18 +79,20 @@ export function About() {
               🎓 {l(profile.degree)}
             </p>
 
-            <dl className="mt-10 grid grid-cols-3 gap-4">
-              {profile.stats.map((s) => (
-                <div key={s.label.en} className="glass flex flex-col-reverse rounded-xl p-4 text-center sm:p-5" data-reveal>
-                  <dt className="mt-1 text-xs text-muted sm:text-sm">{l(s.label)}</dt>
-                  <dd className="font-display text-3xl font-bold text-white sm:text-4xl">
-                    <span className="text-gradient">
-                      <Counter value={s.value} suffix={s.suffix} />
-                    </span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            {profile.stats.length > 0 && (
+              <dl className="mt-10 grid grid-cols-3 gap-4">
+                {profile.stats.map((s) => (
+                  <div key={s.label.en} className="glass flex flex-col-reverse rounded-xl p-4 text-center sm:p-5" data-reveal>
+                    <dt className="mt-1 text-xs text-muted sm:text-sm">{l(s.label)}</dt>
+                    <dd className="font-display text-3xl font-bold text-white sm:text-4xl">
+                      <span className="text-gradient">
+                        <Counter value={s.value} suffix={s.suffix} />
+                      </span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
 
             {profile.cv && (
               <a href={profile.cv} download className="btn-ghost mt-8" data-reveal>

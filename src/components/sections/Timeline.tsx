@@ -61,7 +61,8 @@ export function Timeline() {
                 <div data-reveal className={right ? 'md:col-start-2' : 'md:text-right'}>
                   <div className="glass rounded-2xl p-6 transition duration-300 hover:border-primary/40">
                     <p className="font-mono text-xs text-accent">
-                      {item.period} · {item.type === 'education' ? t.journey.education : t.journey.work}
+                      {item.period && `${item.period} · `}
+                      {item.type === 'education' ? t.journey.education : t.journey.work}
                     </p>
                     <h3 className="mt-2 text-xl font-semibold text-white">{l(item.title)}</h3>
                     <p className="mt-1 text-sm text-primary-light">{item.place}</p>

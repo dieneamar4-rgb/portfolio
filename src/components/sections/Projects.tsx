@@ -51,26 +51,28 @@ export function Projects() {
       <div className="container-x">
         <SectionHeading id="projects-title" kicker={t.projects.kicker} title={t.projects.title} />
 
-        <div role="group" aria-label={t.projects.filterLabel} className="mb-10 flex flex-wrap gap-2" data-reveal>
-          {[ALL, ...techs].map((tech) => {
-            const active = filter === tech
-            return (
-              <button
-                key={tech}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setFilter(tech)}
-                className={`rounded-full border px-4 py-1.5 font-mono text-xs transition duration-300 ${
-                  active
-                    ? 'border-primary bg-primary text-white shadow-[0_0_20px_-4px_var(--color-primary)]'
-                    : 'border-line text-muted hover:border-white/30 hover:text-white'
-                }`}
-              >
-                {tech === ALL ? t.projects.all : tech}
-              </button>
-            )
-          })}
-        </div>
+        {projects.length > 1 && (
+          <div role="group" aria-label={t.projects.filterLabel} className="mb-10 flex flex-wrap gap-2" data-reveal>
+            {[ALL, ...techs].map((tech) => {
+              const active = filter === tech
+              return (
+                <button
+                  key={tech}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setFilter(tech)}
+                  className={`rounded-full border px-4 py-1.5 font-mono text-xs transition duration-300 ${
+                    active
+                      ? 'border-primary bg-primary text-white shadow-[0_0_20px_-4px_var(--color-primary)]'
+                      : 'border-line text-muted hover:border-white/30 hover:text-white'
+                  }`}
+                >
+                  {tech === ALL ? t.projects.all : tech}
+                </button>
+              )
+            })}
+          </div>
+        )}
 
         <ul ref={grid} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {visible.map((p) => (
