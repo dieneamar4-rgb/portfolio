@@ -67,6 +67,21 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'gestion-chambres',
+    title: 'Gestion des chambres du campus',
+    description: {
+      fr: 'Application de bureau JavaFX pour attribuer les chambres d’un campus universitaire.',
+      en: 'JavaFX desktop app for assigning rooms on a university campus.',
+    },
+    details: {
+      fr: 'Projet universitaire réalisé en groupe de quatre. L’application propose trois espaces selon le rôle : l’administrateur gère les bâtiments, les chambres, les étudiants et les comptes, et suit les statistiques d’occupation ; le chef de bâtiment gère les chambres de son bâtiment et y affecte les étudiants ; l’étudiant consulte son profil et sa chambre. Les données sont stockées dans une base MySQL via JDBC.',
+      en: 'University project built in a team of four. The app offers three role-based areas: the administrator manages buildings, rooms, students and accounts, and tracks occupancy statistics; the building manager handles the rooms in their building and assigns students to them; students view their profile and their room. Data is stored in a MySQL database through JDBC.',
+    },
+    stack: ['Java', 'JavaFX', 'MySQL', 'Maven'],
+    image: '/projects/gestion-chambres.webp',
+    github: 'https://github.com/serignemoussanawel/projetjav',
+  },
+  {
     id: 'portfolio',
     title: 'Portfolio 3D',
     description: {
