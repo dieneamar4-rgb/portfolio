@@ -36,4 +36,4 @@ Portfolio personnel d'un **développeur full stack** (diplômé en Développemen
 - Couleurs par catégorie de compétences définies dans `src/data/skills.ts`.
 
 ## À compléter par le propriétaire
-Déjà renseignés : nom (Amar Diéne), localisation (Mbour / Saly, Sénégal), email, photo (`public/avatar.jpg`), université (diplôme 2026), bac (2022), entreprise de stage, projets (Salmakoor, CaisseFlash). Site en ligne : https://amar-diene.vercel.app (projet Vercel `amar-diene`, déploiement par `npx vercel --prod`). Reste à fournir : lien LinkedIn (`profile.ts`), dates et missions du stage (`experience.ts`), chiffres clés (`stats`), CV dans `public/`.
+Déjà renseignés : nom (Amar Diéne), localisation (Mbour / Saly, Sénégal), email, photo (`public/avatar.jpg`), université (diplôme 2026), bac (2022), entreprise de stage, projets (Salmakoor, CaisseFlash, Plateforme UFR SATIC). Site en ligne : https://amar-diene.vercel.app (projet Vercel `amar-diene`, déploiement par `npx vercel --prod`). Reste à fournir : lien LinkedIn (`profile.ts`), dates et missions du stage (`experience.ts`), chiffres clés (`stats`), CV dans `public/`.

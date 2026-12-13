@@ -52,6 +52,21 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'plateforme-satic',
+    title: 'Plateforme UFR SATIC',
+    description: {
+      fr: 'Site institutionnel et intranet de l’UFR SATIC (Université Alioune Diop de Bambey).',
+      en: 'Institutional website and intranet for UFR SATIC (Alioune Diop University of Bambey).',
+    },
+    details: {
+      fr: 'Projet de mémoire réalisé en binôme. Le site public présente les départements, les formations, les actualités et les annonces, avec un assistant IA (Groq) pour répondre aux visiteurs. L’intranet propose quatre espaces selon le rôle : les étudiants consultent cours et emplois du temps et suivent leurs demandes administratives, les enseignants déposent leurs cours par classe, le personnel administratif traite les demandes et publie les contenus, l’administrateur gère les comptes, les classes et les matières, avec import des étudiants par CSV.',
+      en: 'Final-year thesis project built in a team of two. The public site presents departments, programmes, news and announcements, with an AI assistant (Groq) to answer visitors. The intranet offers four role-based areas: students access courses and timetables and track their administrative requests, teachers upload course material per class, administrative staff process requests and publish content, and the administrator manages accounts, classes and subjects, with CSV student import.',
+    },
+    stack: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS'],
+    image: '/projects/plateforme-satic.webp',
+    featured: true,
+  },
+  {
     id: 'portfolio',
     title: 'Portfolio 3D',
     description: {
