@@ -93,7 +93,7 @@ export const projects: Project[] = [
       en: 'Interactive portfolio with 3D scenes (React Three Fiber), scroll animations (GSAP ScrollTrigger), smooth scrolling (Lenis), bilingual FR/EN and optimised for mobile and accessibility.',
     },
     stack: ['React', 'TypeScript', 'Tailwind CSS'],
-    image: '',
+    image: '/projects/portfolio.webp',
     github: 'https://github.com/dieneamar4-rgb/portfolio',
   },
 ]
