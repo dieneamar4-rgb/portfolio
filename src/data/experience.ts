@@ -15,6 +15,19 @@ export const timeline: TimelineItem[] = [
     period: '2026',
     type: 'education',
     title: {
+      fr: 'Certification — Design and Build Agentic Systems',
+      en: 'Certification — Design and Build Agentic Systems',
+    },
+    place: 'OpenAI Academy',
+    description: {
+      fr: 'Conception et développement de systèmes d’IA agentiques.',
+      en: 'Designing and building agentic AI systems.',
+    },
+  },
+  {
+    period: '2026',
+    type: 'education',
+    title: {
       fr: "Diplôme en Développement et Administration d'Applications",
       en: 'Degree in Application Development & Administration',
     },
