@@ -23,8 +23,8 @@ export const profile = {
   } satisfies Localized,
   languages: { fr: 'Français, Anglais', en: 'French, English' } satisfies Localized,
   bio: {
-    fr: "Développeur full stack passionné, je transforme des idées en applications web rapides, robustes et soignées. De l'interface React jusqu'au serveur Linux, j'aime maîtriser toute la chaîne : conception, code, base de données, déploiement et maintenance.",
-    en: 'Passionate full stack developer, I turn ideas into fast, robust and polished web applications. From the React interface down to the Linux server, I enjoy owning the whole chain: design, code, database, deployment and maintenance.',
+    fr: "Développeur fullstack, je conçois et développe des applications web de bout en bout : interface, API, base de données et mise en production. Passionné par l'intelligence artificielle, je m'intéresse particulièrement à son intégration dans des produits concrets : assistants conversationnels, recherche intelligente, automatisation. Mon objectif : créer des outils utiles, performants et agréables à utiliser.",
+    en: 'As a full stack developer, I design and build web applications end to end: interface, API, database and production deployment. Passionate about artificial intelligence, I am particularly interested in integrating it into real products: conversational assistants, intelligent search, automation. My goal: creating tools that are useful, fast and enjoyable to use.',
   } satisfies Localized,
   /** Photo de profil : place ton image dans /public (ex. /avatar.jpg). Laisse vide pour afficher tes initiales. */
   avatar: '/avatar.jpg',
