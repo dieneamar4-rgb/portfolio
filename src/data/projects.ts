@@ -67,6 +67,20 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'the-fork',
+    title: 'The Fork',
+    description: {
+      fr: 'Site vitrine d’un restaurant gastronomique avec réservation de table en ligne.',
+      en: 'Showcase website for a fine-dining restaurant with online table booking.',
+    },
+    details: {
+      fr: 'Le site présente le restaurant, son menu filtrable par catégorie et une galerie photo avec visionneuse. La réservation se fait en trois étapes dans une fenêtre modale : choix du créneau, coordonnées, puis confirmation avec une référence. Une API REST Express revalide chaque demande côté serveur, enregistre la réservation et peut prévenir le gérant par email (Nodemailer).',
+      en: 'The site presents the restaurant, its menu filterable by category and a photo gallery with a lightbox. Booking takes three steps in a modal: choosing a slot, entering contact details, then a confirmation with a reference. An Express REST API revalidates every request on the server, saves the booking and can notify the manager by email (Nodemailer).',
+    },
+    stack: ['Node.js', 'Express', 'JavaScript', 'Tailwind CSS'],
+    image: '/projects/the-fork.webp',
+  },
+  {
     id: 'gestion-chambres',
     title: 'Gestion des chambres du campus',
     description: {
