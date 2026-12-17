@@ -32,7 +32,7 @@ export const skillCategories: SkillCategory[] = [
     id: 'devops',
     label: { fr: 'DevOps / Admin', en: 'DevOps / Admin' },
     color: '#F472B6',
-    skills: ['Linux', 'Docker', 'Windows', 'Git', 'CI/CD', 'Nginx', 'Bash'],
+    skills: ['Linux', 'Docker', 'Windows Server', 'Git', 'CI/CD', 'Nginx', 'Bash'],
   },
   {
     id: 'tools',
