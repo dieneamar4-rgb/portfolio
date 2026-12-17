@@ -29,6 +29,8 @@ export const profile = {
   /** Photo de profil : place ton image dans /public (ex. /avatar.jpg). Laisse vide pour afficher tes initiales. */
   avatar: '/avatar.jpg',
   email: 'dieneamar4@gmail.com',
+  /** Numéro WhatsApp au format international. Laisse vide pour masquer le lien. */
+  whatsapp: '+221 77 412 01 36',
   github: 'https://github.com/dieneamar4-rgb',
   /** Laisse vide pour masquer l'icône. */
   linkedin: '',
@@ -37,5 +39,8 @@ export const profile = {
   /** Chiffres clés de la section À propos, ex. { value: 3, suffix: '+', label: { fr: 'Projets', en: 'Projects' } }. Vide = bloc masqué. */
   stats: [] as { value: number; suffix: string; label: Localized }[],
 }
+
+/** Lien de discussion WhatsApp (chiffres uniquement, exigé par wa.me). */
+export const whatsappUrl = profile.whatsapp && `https://wa.me/${profile.whatsapp.replace(/\D/g, '')}`
 
 export const fullName = `${profile.firstName} ${profile.lastName}`

@@ -1,11 +1,11 @@
 import { useRef, useState } from 'react'
 import { CheckCircle2, Loader2, Mail, MapPin, Send, TriangleAlert } from 'lucide-react'
 import { useLang } from '../../i18n/LanguageContext'
-import { profile } from '../../data/profile'
+import { profile, whatsappUrl } from '../../data/profile'
 import { useReveal } from '../../hooks/useReveal'
 import { isContactConfigured, sendContactMessage, type ContactPayload } from '../../lib/contact'
 import { SectionHeading } from '../ui/SectionHeading'
-import { SocialIcons } from '../ui/SocialIcons'
+import { SocialIcons, WhatsappIcon } from '../ui/SocialIcons'
 
 type Errors = Partial<Record<keyof ContactPayload, string>>
 type Status = 'idle' | 'sending' | 'success' | 'error'
@@ -112,6 +112,20 @@ export function Contact() {
                   {profile.email}
                 </a>
               </li>
+              {whatsappUrl && (
+                <li className="flex items-center gap-3">
+                  <WhatsappIcon className="size-5 text-accent" />
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`WhatsApp : ${profile.whatsapp}`}
+                    className="transition hover:text-white"
+                  >
+                    {profile.whatsapp}
+                  </a>
+                </li>
+              )}
               <li className="flex items-center gap-3">
                 <MapPin className="size-5 text-accent" aria-hidden />
                 {l(profile.location)}
