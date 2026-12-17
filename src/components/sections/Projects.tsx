@@ -4,6 +4,7 @@ import { useLang } from '../../i18n/LanguageContext'
 import { projects, type Project } from '../../data/projects'
 import { useReveal } from '../../hooks/useReveal'
 import { useReducedMotion } from '../../hooks/useMediaQuery'
+import { scrollToId } from '../../hooks/useSmoothScroll'
 import { gsap } from '../../lib/gsap'
 import { SectionHeading } from '../ui/SectionHeading'
 import { TiltCard } from '../ui/TiltCard'
@@ -138,6 +139,20 @@ export function Projects() {
           ))}
         </ul>
         {visible.length === 0 && <p className="text-muted">{t.projects.empty}</p>}
+
+        <div className="mt-14 flex flex-col items-center gap-5 text-center" data-reveal>
+          <p className="text-lg text-muted">{t.projects.more}</p>
+          <a
+            href="#contact"
+            className="btn-primary"
+            onClick={(e) => {
+              e.preventDefault()
+              scrollToId('contact')
+            }}
+          >
+            {t.projects.moreCta} <ArrowUpRight className="size-4" />
+          </a>
+        </div>
       </div>
 
       <ProjectModal project={selected} onClose={() => setSelected(null)} />

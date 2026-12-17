@@ -19,6 +19,8 @@ export const translations = {
       hint: 'Fais glisser la sphère pour la faire tourner',
     },
     projects: {
+      more: 'Pour voir d’autres projets, veuillez me contacter.',
+      moreCta: 'Me contacter',
       kicker: '03 · Projets',
       title: 'Projets sélectionnés',
       all: 'Tous',
@@ -70,6 +72,8 @@ export const translations = {
       hint: 'Drag the sphere to spin it',
     },
     projects: {
+      more: 'To see more projects, please get in touch.',
+      moreCta: 'Contact me',
       kicker: '03 · Projects',
       title: 'Selected work',
       all: 'All',
