@@ -26,19 +26,19 @@ export const skillCategories: SkillCategory[] = [
     id: 'db',
     label: { fr: 'Bases de données', en: 'Databases' },
     color: '#34D399',
-    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis'],
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis', 'Oracle'],
   },
   {
     id: 'devops',
     label: { fr: 'DevOps / Admin', en: 'DevOps / Admin' },
     color: '#F472B6',
-    skills: ['Linux', 'Docker', 'Git', 'CI/CD', 'Nginx', 'Bash'],
+    skills: ['Linux', 'Docker', 'Windows', 'Git', 'CI/CD', 'Nginx', 'Bash'],
   },
   {
     id: 'tools',
     label: { fr: 'Outils', en: 'Tools' },
     color: '#FBBF24',
-    skills: ['VS Code', 'Postman', 'Figma', 'Jira'],
+    skills: ['VS Code', 'Postman', 'Figma', 'Jira', 'UML'],
   },
 ]
 
