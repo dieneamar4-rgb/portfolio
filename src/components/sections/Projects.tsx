@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { ArrowUpRight, ExternalLink } from 'lucide-react'
 import { useLang } from '../../i18n/LanguageContext'
 import { projects, type Project } from '../../data/projects'
@@ -74,15 +74,15 @@ export function Projects() {
           </div>
         )}
 
-        <ul ref={grid} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {visible.map((p) => (
-            <li key={p.id} data-reveal>
+        <ul ref={grid} className="stack-cards grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {visible.map((p, i) => (
+            <li key={p.id} data-reveal style={{ '--i': i } as CSSProperties}>
               <TiltCard className="h-full rounded-2xl">
                 <article className="glass flex h-full flex-col overflow-hidden rounded-2xl transition-colors duration-300 group-hover:border-primary/40">
                   <button
                     type="button"
                     onClick={() => setSelected(p)}
-                    className="relative aspect-[16/10] overflow-hidden text-left"
+                    className="relative aspect-[2/1] overflow-hidden md:aspect-[16/10] text-left"
                     aria-label={`${t.projects.details} : ${p.title}`}
                   >
                     <ProjectVisual project={p} />
@@ -92,7 +92,7 @@ export function Projects() {
                       </span>
                     </span>
                   </button>
-                  <div className="flex flex-1 flex-col p-6">
+                  <div className="flex flex-1 flex-col p-5 md:p-6">
                     <h3 className="text-xl font-semibold text-white">{p.title}</h3>
                     <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{l(p.description)}</p>
                     <ul className="mt-4 flex flex-wrap gap-1.5" aria-label={t.projects.stack}>
