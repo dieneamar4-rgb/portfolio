@@ -111,11 +111,11 @@ html.has-custom-cursor, html.has-custom-cursor * {
 
 /* Projets sur mobile : les cartes se figent en haut et s'empilent au défilement.
    Flex et non grid : un élément sticky ne peut pas sortir de sa cellule de grille. */
-@media (max-width: 47.99rem) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+@media (max-width: 47.99rem) and (min-height: 610px) and (prefers-reduced-motion: no-preference) {
   .stack-cards { display: flex; flex-direction: column; }
   .stack-cards > li {
     position: sticky;
-    top: calc(4.75rem + var(--i) * 10px);
+    top: calc(4.75rem + var(--i) * 14px);
     display: grid;
     min-height: 29rem;
   }
